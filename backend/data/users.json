@@ -1,0 +1,16 @@
+{
+  "23951a051f@iare.ac.in": {
+    "id": "a9d5a57c-5f62-45e2-a9a2-8d811790b1cb",
+    "name": "GOUDA BHOOMESH",
+    "email": "23951a051f@iare.ac.in",
+    "password": "scrypt:32768:8:1$A2cdcLKbhlsT3BPc$2fa71087208018870a25e6abfb36aba98b4a639c70a11a2bb91112214e9957fd39a833870ac3736ba1f35bea44424f666cea20fa3774744fb777b521033e3d80",
+    "created_at": "2025-11-27T15:54:49.458999Z"
+  },
+  "karajagipratik@gmail.com": {
+    "id": "4bd47deb-916b-4489-845e-d5892bb49a52",
+    "name": "chikki",
+    "email": "karajagipratik@gmail.com",
+    "password": "scrypt:32768:8:1$BSVaiyK8ZE34FdCp$6100c5508641fe232457896eec171964f74519860330178661e1bc8f08966ed16fc0d9d568573fe5932448cf1de7c0995ed7cb1c90f18914f6548901f6762f33",
+    "created_at": "2025-11-27T16:16:35.031746Z"
+  }
+}
